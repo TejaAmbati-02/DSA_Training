@@ -1,5 +1,8 @@
 .idea
 .venv
-.vscode
 cmake-build-debug
-CMakeLists.txt
+*.class
+*.exe
+.DS_Store
+C++/3-stl/learning_stl
+DSA_Training.iml

@@ -1,0 +1,79 @@
+Containers
+Algorithms
+Functions
+Iterators
+
+
+1. Pair (utility library)
+2. Vectors
+    - initialization
+    - push_back
+    - emplace_back
+    - front
+    - back
+    - iterator
+    - for each
+    - erase
+    - insert
+    - size
+    - access element
+    - swap
+    - clear
+3. list
+    - push_front / emplace_front
+    - front
+4. deque
+5. stack (LIFO)
+    - push / emplace
+    - top
+    - pop
+    - size
+    - swap
+    - empty
+6. Queue (FIFO)
+    - push / emplace
+    - front
+    - pop
+    - size
+    - swap
+    - empty
+7. Priority Queue (Internally Heap)
+    - top
+    - pop
+    - push / emplace
+    - empty
+    - size
+8. Set Container
+    - insert / emplace
+    - find()
+    - erase (iterator, element, (it1, it2))
+    - count
+    - lower_bound
+    - upper_bound
+9. multiset
+    - insert
+    - erase
+10. unordered_set (lower_bound and upper_bound does not works)
+11. map
+    - insert / emplace / mpp[key] = value
+    - find
+    - empty
+    - size
+    - lower_bound (>=) first key
+    - upper_bound (>) first key
+    - unordered_map
+12. multimap
+    - equal_range
+13. Functions and Algorithms
+    - sort -> internal comparator that takes el1 and el2 and tells you if el1 should be before el2 or not
+    - accumulate
+    - count
+    - find
+    - comparator
+    - next_permutation
+    - prev_permutation
+    - max_element -> gives address
+    - min_elements -> gives address
+    - reverse
+    - pow
+
