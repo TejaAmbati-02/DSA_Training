@@ -18,51 +18,50 @@ print(val)
 heapq.heapreplace(val, 1)
 print(val)
 
-print(heapq.nlargest(3, [7,1,5,3,10]))
+print(heapq.nlargest(3, [7, 1, 5, 3, 10]))
 
-print(heapq.nsmallest(3, [7,1,5,3,10]))
+print(heapq.nsmallest(3, [7, 1, 5, 3, 10]))
 
-arr = [7,8,2,1,-16,6]
+arr = [7, 8, 2, 1, -16, 6]
 val = []
 
 for items in arr:
-    heapq.heappush(val,items)
+    heapq.heappush(val, items)
 print(val)
 
 
-arr = [7,8,2,1,-16,6]
+arr = [7, 8, 2, 1, -16, 6]
 heapq.heapify(arr)
 print(arr)
 
-arr = [6,7,8,9,10]
+arr = [6, 7, 8, 9, 10]
 pq = []
 
 for item in arr:
     heapq.heappush(pq, -1 * item)
 
-print(-1* pq[0])
+print(-1 * pq[0])
 
 import bisect
 
-arr = [ 4, 5, 6, 7, 7, 9, 10, 12, 12, 13]
+arr = [4, 5, 6, 7, 7, 9, 10, 12, 12, 13]
 print(bisect.bisect_left(arr, 5))
 print(bisect.bisect_right(arr, 5))
 bisect.insort(arr, 5)
 print(arr)
 
 
-
 import itertools
 
-arr = [1,5,6,7]
+arr = [1, 5, 6, 7]
 print(list(itertools.combinations(arr, 2)))
 print(list(itertools.combinations(arr, 3)))
 print(list(itertools.combinations_with_replacement(arr, 3)))
 print(list(itertools.permutations(arr, 2)))
 
-arr1 = [1,2]
-arr2 = [3,4]
-arr3 = [5,6]
+arr1 = [1, 2]
+arr2 = [3, 4]
+arr3 = [5, 6]
 print(list(itertools.product(arr1, arr2, arr3)))
 
 
@@ -73,12 +72,12 @@ print(list(itertools.product(arr1, arr2, arr3)))
 arr = list(itertools.repeat(5, 6))
 print(arr)
 
-print(list(itertools.chain([1,2],[5,6],[3,4])))
+print(list(itertools.chain([1, 2], [5, 6], [3, 4])))
 
-arr = [1,3,6,10]
+arr = [1, 3, 6, 10]
 print(list(itertools.accumulate(arr)))
 
-print(list(itertools.accumulate(arr, lambda x, y : x * y)))
+print(list(itertools.accumulate(arr, lambda x, y: x * y)))
 
 import math
 
@@ -111,11 +110,11 @@ print(random.random())
 print(random.randint(1, 10))
 print(random.randrange(0, 100, 2))
 
-print(random.choice([1,6,7,8]))
+print(random.choice([1, 6, 7, 8]))
 
-print(random.sample([1,6,7,8], 2))
+print(random.sample([1, 6, 7, 8], 2))
 
-arr = [1,5,6,7]
+arr = [1, 5, 6, 7]
 random.shuffle(arr)
 print(arr)
 

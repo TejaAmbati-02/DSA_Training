@@ -7,7 +7,8 @@ print("2 + 3 = ", 2 + 3)
 x = 5
 y = 10
 
-if x < y : print("x is smaller than y")
+if x < y:
+    print("x is smaller than y")
 
 x = 5
 y = 10
@@ -30,11 +31,11 @@ print("Hello " + name)
 print("Hello " * 3)
 
 # Length
-print(len(name)) # 3
+print(len(name))  # 3
 
 print("Line 1\nLine 2")
 print("Name:\tTeja")
-print("He said \"Hello\"")
+print('He said "Hello"')
 
 name = "Teja"
 age = 26
@@ -49,23 +50,23 @@ print(text.find("World"))
 # "  Hello World  "
 #  0123456789
 
-print(10 + 5)   # 15 (Add)
-print(10 - 5)   # 5 (Subtract)
-print(10 * 5)   # 50 (Multiply)
-print(10 / 3)   # 3.333 (Division)
+print(10 + 5)  # 15 (Add)
+print(10 - 5)  # 5 (Subtract)
+print(10 * 5)  # 50 (Multiply)
+print(10 / 3)  # 3.333 (Division)
 print(10 // 3)  # 3 (Floor Division)
-print(10 % 3)   # 1 (Modulus/Remainder)
-print(2 ** 3)   # 8 (Power)
+print(10 % 3)  # 1 (Modulus/Remainder)
+print(2**3)  # 8 (Power)
 
 age = "25"
-age_num = int(age) # Converts string to int
+age_num = int(age)  # Converts string to int
 
 price = 99.99
-price_str = str(price) # Converts float to string
+price_str = str(price)  # Converts float to string
 
-print(5 == 5)   # True
-print(5 != 3)   # True
-print(5 > 3)    # True
+print(5 == 5)  # True
+print(5 != 3)  # True
+print(5 > 3)  # True
 
 marks = 85
 
@@ -78,7 +79,7 @@ else:
 
 age = 20
 status = "Adult" if age >= 18 else "Minor"
-print(status) # Adult
+print(status)  # Adult
 
 age = 20
 has_id = True
@@ -112,36 +113,44 @@ while i <= 5:
 #     print("This will run forever")
 #     # Press Ctrl+C to stop
 
+
 def greet(name):
     print(f"Hello, {name}!")
 
-greet("Teja")   # Output: Hello, Tejs!
-greet("Sai") # Output: Hello, Sai!
+
+greet("Teja")  # Output: Hello, Tejs!
+greet("Sai")  # Output: Hello, Sai!
+
 
 def my_func(c1, c2, c3):
     print(c3 + " is smartest")
 
+
 my_func(c1="Emil", c2="Tobias", c3="Linus")
+
 
 def my_func1(country="India"):
     print("I am from " + country)
 
+
 my_func1("Sweden")
-my_func1() # Uses default "India"
+my_func1()  # Uses default "India"
+
 
 def my_func2(*kids):
     print("The youngest child is " + kids[2])
 
+
 my_func("Emil", "Tobias", "Linus")
+
 
 # Print your name and age.
 def my_func3(details):
     print(f"Name is {details['name']} and age is {details['age']}")
 
-details = {"name":"Teja", "age": 26}
+
+details = {"name": "Teja", "age": 26}
 my_func3(details)
-
-
 
 
 # Create a calculator (+, -, *, /).
@@ -169,6 +178,6 @@ for i in range(1, 11):
 # Write a function to greet someone.
 def greet1(name):
     print(f"Hello, {name}!")
+
+
 greet("Teja")
-
-

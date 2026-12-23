@@ -6,7 +6,7 @@
 # *****
 
 n = 5
-for i in range(1, n+1):
+for i in range(1, n + 1):
     print("*" * n)
 
 print("==============")
@@ -16,7 +16,7 @@ print("==============")
 # **
 # ***
 # ****
-for i in range(1, n+1):
+for i in range(1, n + 1):
     print("*" * i)
 
 print("==============")
@@ -28,7 +28,7 @@ print("==============")
 # 1234
 # 12345
 
-for i in range(1, n+1):
+for i in range(1, n + 1):
     for j in range(1, i + 1):
         print(j, end="")
     print()
@@ -42,7 +42,7 @@ print("==============")
 # 4444
 # 55555
 
-for i in range(1, n+1):
+for i in range(1, n + 1):
     for j in range(1, i + 1):
         print(i, end="")
     print()
@@ -50,35 +50,35 @@ for i in range(1, n+1):
 print("==============")
 
 # Pattern 5
-for i in range(1, n+1):
-    for j in range(1, n-i+2):
+for i in range(1, n + 1):
+    for j in range(1, n - i + 2):
         print("*", end="")
     print()
 
 print("==============")
 
 # Pattern 6
-for i in range(1, n+1):
-    for j in range(1, n-i+2):
+for i in range(1, n + 1):
+    for j in range(1, n - i + 2):
         print(j, end="")
     print()
 
 print("==============")
 
 # Pattern 7
-for i in range(1, n+1):
-    for j in range(1, n-i+1):
+for i in range(1, n + 1):
+    for j in range(1, n - i + 1):
         print(" ", end="")
     for j in range(1, 2 * i):
         print("*", end="")
     print()
 
-print("==============")
+print("======Pattern 8========")
 
 # Pattern 8
 n = 5
-for i in range(n+1, 1, -1):
-    for j in range((n+1)-i):
+for i in range(n + 1, 1, -1):
+    for j in range((n + 1) - i):
         print(" ", end="")
     for k in range(2 * i - 3):
         print("*", end="")
@@ -88,13 +88,13 @@ print("==============")
 
 # Pattern 9
 for i in range(1, n):
-    for j in range(1, n-i+1):
+    for j in range(1, n - i + 1):
         print(" ", end="")
     for j in range(1, 2 * i):
         print("*", end="")
     print()
-for i in range(n+1, 1, -1):
-    for j in range((n+1)-i):
+for i in range(n + 1, 1, -1):
+    for j in range((n + 1) - i):
         print(" ", end="")
     for k in range(2 * i - 3):
         print("*", end="")
@@ -105,8 +105,8 @@ print("==============")
 # Pattern 10
 for i in range(1, n):
     print("*" * i)
-for i in range(1, n+1):
-    for j in range(1, n-i+2):
+for i in range(1, n + 1):
+    for j in range(1, n - i + 2):
         print("*", end="")
     print()
 
@@ -114,8 +114,8 @@ print("==============")
 
 
 # Pattern 11
-for i in range(1, n+1):
-    for j in range(1, i+1):
+for i in range(1, n + 1):
+    for j in range(1, i + 1):
         if (i + j) % 2 == 0:
             print("1", end="")
         else:
@@ -142,8 +142,8 @@ print("==============")
 
 # Pattern 13
 counter = 1
-for i in range(1, n+1):
-    for j in range(1, i+1):
+for i in range(1, n + 1):
+    for j in range(1, i + 1):
         print(counter, end=" ")
         counter += 1
     print()
@@ -151,7 +151,7 @@ for i in range(1, n+1):
 print("==============")
 
 # Pattern 14
-for i in range(1, n+1):
+for i in range(1, n + 1):
     start_char = 65
     for j in range(1, i + 1):
         print(chr(start_char), end=" ")
@@ -161,7 +161,7 @@ for i in range(1, n+1):
 print("==============")
 
 # Pattern 15
-for i in range(1, n+1):
+for i in range(1, n + 1):
     start_char = 65
     for j in range(n - i + 1, 0, -1):
         print(chr(start_char), end=" ")
@@ -185,10 +185,10 @@ for i in range(n):
     print(" " * (n - i - 1), end="")
 
     for j in range(i + 1):
-        print(chr(ord('A') + j), end="")
+        print(chr(ord("A") + j), end="")
 
     for j in range(i - 1, -1, -1):
-        print(chr(ord('A') + j), end="")
+        print(chr(ord("A") + j), end="")
 
     print()
 
@@ -196,8 +196,8 @@ print("==============")
 
 # Pattern 18
 for i in range(n):
-    starting_value = ord('A') + (n - i - 1)
-    for ch in range(starting_value, ord('A') + n):
+    starting_value = ord("A") + (n - i - 1)
+    for ch in range(starting_value, ord("A") + n):
         print(chr(ch), end=" ")
     print()
 
@@ -275,7 +275,7 @@ print("==============")
 # Pattern 21
 
 for i in range(1, n + 1):
-    for j in range(1, n+1):
+    for j in range(1, n + 1):
         if i == 1 or i == n or j == 1 or j == n:
             print("*", end="")
         else:
@@ -285,12 +285,12 @@ for i in range(1, n + 1):
 print("==============")
 
 # Pattern 22
-for i in range(2*n-1):
-    for j in range(2*n-1):
+for i in range(2 * n - 1):
+    for j in range(2 * n - 1):
         top = i
-        bottom = (2*n - 2)-i
+        bottom = (2 * n - 2) - i
         left = j
-        right = (2*n - 2)-j
+        right = (2 * n - 2) - j
         value = n - min(min(top, bottom), min(left, right))
 
         print(value, end="")

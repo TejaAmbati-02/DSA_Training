@@ -1,16 +1,16 @@
-'''
+"""
 Asyncio import statement as i am using async style of programming
-'''
+"""
 
 import asyncio
 
 
 # Count digits of a number
 class Maths:
-    ''' Maths classs'''
+    """Maths classs"""
 
     async def count_digits_of_a_number(self, value):
-        '''Problem Count Digits of a Number'''
+        """Problem Count Digits of a Number"""
         if value < 10:
             return 1
         elif value <= 99:
