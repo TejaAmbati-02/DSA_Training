@@ -100,8 +100,7 @@ for fruit in ["apple", "banana"]:
 
 for i in range(3):
     print(i)
-else:
-    print("Loop done!")
+print("Loop done!")
 
 
 i = 1

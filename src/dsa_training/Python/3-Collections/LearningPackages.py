@@ -82,7 +82,7 @@ print(list(enumerate(arr)))
 for index, value in enumerate(arr):
     print(index, value)
 
-for i in range(0, len(arr)):
+for i in range(len(arr)):
     print(i, arr[i])
 
 arr = [5, 6, 1]
@@ -92,7 +92,7 @@ print(list(range(5)))
 print(list(range(2, 5)))
 print(list(range(2, 15, 3)))
 
-from collections import deque, Counter, defaultdict, OrderedDict, namedtuple
+from collections import Counter, defaultdict, deque
 
 dq = deque([2, 3, 1])
 dq.append(5)
