@@ -92,6 +92,7 @@ Python Libraries (Pre-Written, Optimised Code)
     - replace
     - find, rfind
     - index
+    - startswith, endswith, count, isalpha, isdigit, isalnum
 
 
 Collections
