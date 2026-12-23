@@ -123,23 +123,23 @@ def my_func(c1, c2, c3):
 
 my_func(c1="Emil", c2="Tobias", c3="Linus")
 
-def my_func(country="India"):
+def my_func1(country="India"):
     print("I am from " + country)
 
-my_func("Sweden")
-my_func() # Uses default "India"
+my_func1("Sweden")
+my_func1() # Uses default "India"
 
-def my_func(*kids):
+def my_func2(*kids):
     print("The youngest child is " + kids[2])
 
 my_func("Emil", "Tobias", "Linus")
 
 # Print your name and age.
-def my_func(details):
+def my_func3(details):
     print(f"Name is {details['name']} and age is {details['age']}")
 
 details = {"name":"Teja", "age": 26}
-my_func(details)
+my_func3(details)
 
 
 
@@ -167,7 +167,7 @@ for i in range(1, 11):
 
 
 # Write a function to greet someone.
-def greet(name):
+def greet1(name):
     print(f"Hello, {name}!")
 greet("Teja")
 
