@@ -6,16 +6,92 @@ Python Libraries (Pre-Written, Optimised Code)
 2. Collections Module
     In counter, arr.elements() gives iterator object
     In Counter, c1 + c2 gives output based on insertion order of C1, & gives intersection baseline of c1, | takes the max number of occurances count
-3. Priority Queue
-4. Bisect-Binary Search
-5. Itertools - iteration tools
-6. Math Module
-7. Random Module
-8. List Methods
-9. Dict Methods
-10. Set Methods
-11. String Methods
+3. Priority Queue :
+    - 1st element is always the Smallest, rest don't gurantee any order.
+    - Find min or max in array with O(1) time complexity
+    - MinHeap
+    - MaxHeap
+    - heappush, heappop, heapify, heappushpop(1st push then pop), heapreplace(1st pop then push), heap[0], nlargest, nsmallest
+    - When to use :
+        - Priority Queue
+        - K Largest / Smallest elements
+        - Merge K Sorted Lists
+        - Dijkstra's Algorithm
 
+4. Bisect-Binary Search : O(log n)
+    - bisect_left : gives index from left where we can insert the element so that list is sorted
+    - bisect_right : gives index from right where we can insert the element so that list is sorted
+    - bisect : By default it is bisect_right
+    - insort_right : insert at the right such that it make sure is in sorted order afer insert too.
+    - insort : insert at the right such that it make sure is in sorted order afer insert too.
+    - insort_left : insert at the left such that it make sure is in sorted order afer insert too.
+5. Itertools - iteration tools
+    - combinations : itertools.combinations returns iterable object
+    - combinations_with_replacement : returns iterable object
+    - permutations : returns iterable object
+    - product : returns iterable object : Gives Cross product of 2 or more Lists
+    - cycle : returns iterable object : Keep on printing the list or items in the iterable (infinite loop)
+    - repeats: returns iterable object : repeat given item given number of times in the list
+    - chain: returns iterable object : chain 2 or more lists into 1 list
+    - accumulate : returns iterable object , accumulate with lambda : returns iterable object : Gives Cummulative sum 
+
+6. Math Module
+    - .pi, .c
+    - pow
+    - sqrt
+    - factorial
+    - gcd
+    - lcm
+    - log, log10, log2
+    - sin, cos, degrees, radians
+    - ceil, floor
+    - isfinite, isinf
+7. Random Module
+    - random
+    - randint
+    - randrange
+    - choice
+    - sample
+    - shuffle : inplace shuffle the list
+    - uniform
+8. List Methods
+    - append
+    - extend
+    - insert
+    - remove
+    - pop, pop(ind)
+    - index
+    - count
+    - sort, sort(reverse = True)
+    - reverse
+    - clear
+    - copy (Shallow copy the chnage in original array will not affect the copied array)
+
+9. Dict Methods
+    - get, get(default)
+    - update
+    - pop
+    - popitem
+    - .keys, .values, .items
+
+10. Set Methods
+    - add
+    - remove
+    - discard
+    - pop
+    - clear
+    - copy
+11. String Methods
+    - upper
+    - lower
+    - capitalize
+    - title
+    - strip
+    - split, split()
+    - join
+    - replace
+    - find, rfind
+    - index
 
 
 Collections
@@ -27,5 +103,6 @@ Collections
     never raises keyerror, creates default value
 4.) ordereddict : Maintain order of insertion
     in, move_to_end, popitem
+    - Applications : LRU Cache
 5.) namedtuple
     Tuples with named fields (immutable)
