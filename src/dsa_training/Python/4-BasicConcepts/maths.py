@@ -9,7 +9,7 @@ import math
 class Maths:
     """Maths classs"""
 
-    def count_digits_of_a_number(self, value: int):
+    def count_digits_of_a_number(self, value: int) -> int:
         """Problem Count Digits of a Number. Count digits of a number"""
         if value == 0:
             return 1
@@ -19,11 +19,11 @@ class Maths:
             count += 1
         return count
 
-    def count_digits_of_a_number_opt(self, value: int):
+    def count_digits_of_a_number_opt(self, value: int) -> int:
         ''' log10 optimizations for count of numbers '''
         return int(math.log10(value) + 1)
 
-    def count_odd_digits(self, value: int):
+    def count_odd_digits(self, value: int) -> int:
         ''' Program to Count number of Odd Numbers '''
         counter = 0
         while value:
@@ -33,7 +33,7 @@ class Maths:
                 counter += 1
         return counter
 
-    def reverse_a_number(self, value: int):
+    def reverse_a_number(self, value: int) -> int:
         ''' Reverse a Number '''
         new_value = 0
         while value:
@@ -41,7 +41,7 @@ class Maths:
             value //= 10
         return new_value
 
-    def palindrome_number(self, value: int):
+    def palindrome_number(self, value: int) -> bool:
         ''' Check whether the number is palindrome or not '''
         copy_value = value
         new_value = 0
@@ -50,7 +50,7 @@ class Maths:
             value //= 10
         return new_value == copy_value
 
-    def return_largest_digit_in_a_number(self, value: int):
+    def return_largest_digit_in_a_number(self, value: int) -> int:
         ''' Return Largest Digit in a Number '''
         largest_digit = -1
         while value:
@@ -59,6 +59,53 @@ class Maths:
             if digit > largest_digit:
                 largest_digit = digit
         return largest_digit
+
+    def factorial_of_given_number(self, value) -> int:
+        ''' Print factorial of given Number '''
+        fact = 1
+        while value:
+            fact *= value
+            value -= 1
+        return fact
+
+    def find_num_of_digits(self, n) -> int:
+        ''' Private Function to find number of digits '''
+        count_n = 0
+
+        if n == 0:
+            return 1
+
+        while n:
+            n //= 10
+            count_n += 1
+
+        return count_n
+
+    def check_number_is_armstrong(self, value) -> bool:
+        ''' Check Armstrong or Not '''
+        if value < 0:
+            return False
+        power_value = self.find_num_of_digits(value)
+        original_value = value
+        sum_value = 0
+
+        while value:
+            digit = value % 10
+            sum_value += digit ** power_value
+            value //= 10
+        return sum_value == original_value
+
+    def check_for_perfect_number(self, value) -> bool:
+        ''' Perfect Number : divisibles sum is equal to the value '''
+        if value <= 1:
+            return False
+        else:
+            copy_value = value
+            divisibles = 0
+            for i in range(1, math.ceil((copy_value//2)+1)):
+                if value % i == 0:
+                    divisibles += i
+            return value == divisibles
 
 
 maths = Maths()
@@ -79,4 +126,13 @@ result = maths.palindrome_number(545)
 print(result)
 
 result = maths.return_largest_digit_in_a_number(8954519)
+print(result)
+
+result = maths.factorial_of_given_number(5)
+print(result)
+
+result = maths.check_number_is_armstrong(54)
+print(result)
+
+result = maths.check_for_perfect_number(28)
 print(result)
