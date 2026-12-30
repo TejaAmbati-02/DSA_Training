@@ -107,6 +107,38 @@ class Maths:
                     divisibles += i
             return value == divisibles
 
+    def check_prime_number(self, value):
+        ''' A prime number is a number which has no divisors except 1 
+        and itself. '''
+        if value == 1:
+            return False
+        for i in range(2, int(value ** 0.5) + 1):
+            if value % i == 0:
+                return False
+        return True
+
+    def count_prime_numbers_till_n(self, value):
+        ''' number of prime numbers in the range [1, n] '''
+        count = 0
+        for i in range(2, value + 1):
+            is_prime = True
+            for j in range(2, i):
+                if i % j == 0:
+                    is_prime = False
+                    break
+            if is_prime:
+                count += 1
+        return count
+
+    def gcd_of_two_numbers(self, value1, value2):
+        ''' Find GCD of 2 numbers '''
+        value = min(value1, value2)
+        gcd = 1
+        for i in range(2, value + 1):
+            if value1 % i == 0 and value2 % i == 0:
+                gcd = i
+        return gcd
+
 
 maths = Maths()
 
@@ -135,4 +167,7 @@ result = maths.check_number_is_armstrong(54)
 print(result)
 
 result = maths.check_for_perfect_number(28)
+print(result)
+
+result = maths.check_prime_number(7)  # 28
 print(result)
